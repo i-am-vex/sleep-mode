@@ -1,6 +1,6 @@
 # Learner One of One
 
-🔴 *pure daft. A midnight data return hands back exactly one learner, and he stands up.*
+🔴 *pure daft, a midnight data return hands back exactly one learner, and he stands up.*
 
 ---
 
@@ -39,6 +39,8 @@ At 23:41 the man every college rings at this hour comes in. Tea a degree off sca
 He takes the laminated Procedure off the wall and turns it over, and on the back, in my own handwriting, from a night I don't remember, it says *put this in a function.* Neither of us says anything for a bit.
 
 Then he does it properly, one clean split on the actual line break this time, and the giant comes apart like a crowd leaving a concert. Sixteen hundred students walk out into the car park in their coats, blinking at the lights, and every single one of them stops at the radiator to say thank you to the nan. *"Mind how you go,"* she says. The two Hannahs leave as two, at last, arguing cheerfully about who's the capital one. Learner Two stays. Nobody comes for him. She shuffles up and lets him sit on the carrier bag, and he's quite happy there, being nothing, passing everything.
+
+![The colossal student dissolving into a storm of particles against the night sky above a low brick sixth-form college, faint glowing rows of spreadsheet data still visible across his navy jumper, as a crowd of teenagers in winter coats pours out of the lit doors into the sodium-lit car park, their breath showing in the cold.](./images/learner-one-of-one-shatter.jpg)
 
 Up on the roof, the control plane's little lamp has been green all night. It saw the whole college turn into one boy and said ALIVE. It saw the guard screaming in the brackets and said ALIVE. It isn't allowed to look inside, and it's right not to, and that is exactly why it never helped.
 
