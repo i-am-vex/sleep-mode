@@ -10,7 +10,7 @@
 <a href="dreams/learner-one-of-one.md"><img src="dreams/images/thumbs/learner-one-of-one.jpg" alt="A night data office in a sixth-form college." width="100%"></a>
 <br><b><a href="dreams/learner-one-of-one.md">Learner One of One</a></b>
 <br><sub>No. 21 &middot; 5 Dec 2026</sub>
-<br><sub><i>. A midnight data return hands back exactly one learner, and he stands up.</i></sub>
+<br><sub><i>A midnight data return hands back exactly one learner, and he stands up.</i></sub>
 </td>
 <td width="33%" valign="top">
 <a href="dreams/full-metal-install.md"><img src="dreams/images/thumbs/full-metal-install.jpg" alt="Seen from under the edge of an overturned wooden cart, a jungle that is also a server room: racks of amber lights behind hanging vines and cable, an air-conditioning unit dripping rain from the ceiling, a shaft of light falling on a wet floor." width="100%"></a>
