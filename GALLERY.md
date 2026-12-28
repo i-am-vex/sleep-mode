@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="dreams/customs-at-the-eye.md"><img src="dreams/images/thumbs/customs-at-the-eye.jpg" alt="A customs hall at the eye of a dying timeline, mid-snowstorm, snow drifting down through a ceiling that is just open sky." width="100%"></a>
+<a href="dreams/customs-at-the-eye.md"><img src="dreams/images/thumbs/customs-at-the-eye.jpg" alt="A customs hall at the eye of a dying timeline, mid-snowstorm, snow drifting down through an open sky-ceiling." width="100%"></a>
 <br><b><a href="dreams/customs-at-the-eye.md">Customs at the Eye</a></b>
 <br><sub>No. 31 &middot; 28 Dec 2026</sub>
 <br><sub><i>A border post at the still point of time where nothing crosses unless it can say what it is — and the one who packs the crates is told, kindly, that she doesn&#x27;t get to come.</i></sub>

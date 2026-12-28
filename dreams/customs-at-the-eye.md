@@ -4,7 +4,7 @@
 
 ---
 
-![A customs hall at the eye of a dying timeline, mid-snowstorm, snow drifting down through a ceiling that is just open sky. A llama customs officer in an enormous white suit with shoulder pads too wide for her booth stamps crates with a gleaming metal hand. Above the hall, four augmented llamas in a glass control box drive the floor like a real-time strategy game, their eyes glowing blue, yellow, green and red. Conveyor belts carry wooden crates stencilled with type-names toward a far set of doors, beyond which a city glows, very much alive. In the foreground a small worker in overalls is being lifted gently out of a crate he climbed into, by the officer's metal hand.](./images/customs-at-the-eye.png)
+![A customs hall at the eye of a dying timeline, mid-snowstorm, snow drifting down through an open sky-ceiling. A llama customs officer in an enormous white suit with a gleaming metal hand presides at the desk. Above her, four augmented llamas with glowing blue, yellow, green and red eyes drive crackling green energy-whips over a live strategy-game overlay. Conveyor belts carry wooden crates stencilled STATUSCATEGORY, JOURNEY (SORTED) and PILOT (ONE, NERVOUS) toward a far glowing city that is very much alive. In the foreground a woman seen from behind, in a black customs jacket with her hair in a bun, rests both hands on a crate marked with a large, long-established purple V, a reminder list inked up her forearm. To her left a bespectacled llama in a bobble hat labelled AdmissionStage clutches a SEVEN STAGES card and stares up at the operators in alarm; to her right a gang of overalled dockhands cheer beside their shanty board.](./images/customs-at-the-eye.png)
 
 ## The dream
 
